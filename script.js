@@ -1,14 +1,706 @@
 const products = [
- {id:1,name:"The Everyday Glow Set",category:"Beauty",price:24.00,tag:"BEAUTY EDIT",description:"A simple self-care inspired set for your everyday routine. Replace this demo listing with a verified product and current details.",image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",featured:true},
- {id:2,name:"The Calm Space Organizer",category:"Home",price:18.50,tag:"HOME FAVOURITE",description:"A neat little storage idea to make your everyday space feel more considered. Replace with a real product before publishing.",image:"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",featured:true},
- {id:3,name:"The Minimal Everyday Tote",category:"Style",price:32.00,tag:"STYLE FIND",description:"An easy everyday accessory with a timeless feel. Add verified material, sizing and retailer information.",image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",featured:true},
- {id:4,name:"The Desk Upgrade",category:"Tech",price:49.00,tag:"SMART FIND",description:"A practical desk upgrade for a calmer, more organised work space. Replace with a specific tested or researched item.",image:"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85",featured:true},
- {id:5,name:"The Little Gift Edit",category:"Gifts",price:15.00,tag:"GIFTABLE",description:"A thoughtful gift idea for someone who appreciates the little things. Add a real product and a working destination link.",image:"https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=900&q=85",featured:true},
- {id:6,name:"The Kitchen Essential",category:"Home",price:59.00,tag:"EDITOR'S PICK",description:"A useful kitchen addition selected for everyday convenience. Verify the product, price and availability before publishing.",image:"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85",featured:true}
+  {
+    "id": 1,
+    "name": "COSRX Advanced Snail 96 Mucin Essence",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Hydrating facial essence.",
+    "descriptions": {
+      "en": "Hydrating facial essence.",
+      "es": "Esencia facial hidratante.",
+      "ro": "Esență facială hidratantă."
+    },
+    "affiliateUrl": "https://link.amazon/B0aeB0bxv",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "LANEIGE Lip Sleeping Mask",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Overnight lip care.",
+    "descriptions": {
+      "en": "Overnight lip care.",
+      "es": "Cuidado labial nocturno.",
+      "ro": "Îngrijire nocturnă pentru buze."
+    },
+    "affiliateUrl": "https://link.amazon/B04NM8G0v",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "e.l.f. Halo Glow Liquid Filter",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Luminous makeup base.",
+    "descriptions": {
+      "en": "Luminous makeup base.",
+      "es": "Base de maquillaje luminosa.",
+      "ro": "Bază de machiaj luminoasă."
+    },
+    "affiliateUrl": "https://link.amazon/B09koVwpS",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "NYX Professional Makeup",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Makeup find for your routine.",
+    "descriptions": {
+      "en": "Makeup find for your routine.",
+      "es": "Maquillaje para tu rutina.",
+      "ro": "Machiaj pentru rutina ta."
+    },
+    "affiliateUrl": "https://link.amazon/B0jhtjq65",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "name": "CeraVe Hydrating Cleanser",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Gentle facial cleansing.",
+    "descriptions": {
+      "en": "Gentle facial cleansing.",
+      "es": "Limpieza facial suave.",
+      "ro": "Curățare facială delicată."
+    },
+    "affiliateUrl": "https://link.amazon/B0gGMOFvx",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "medicube Booster Pro",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Facial skincare device.",
+    "descriptions": {
+      "en": "Facial skincare device.",
+      "es": "Dispositivo de cuidado facial.",
+      "ro": "Dispozitiv de îngrijire facială."
+    },
+    "affiliateUrl": "https://link.amazon/B0ieWTz9c",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "name": "Beauty of Joseon Relief Sun SPF50+",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Daily facial sunscreen.",
+    "descriptions": {
+      "en": "Daily facial sunscreen.",
+      "es": "Protector solar facial diario.",
+      "ro": "Protecție solară facială zilnică."
+    },
+    "affiliateUrl": "https://link.amazon/B0a2tcHBI",
+    "featured": true
+  },
+  {
+    "id": 8,
+    "name": "Tree Hut Moroccan Rose Sugar Scrub",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Rose-scented body scrub.",
+    "descriptions": {
+      "en": "Rose-scented body scrub.",
+      "es": "Exfoliante corporal con aroma a rosa.",
+      "ro": "Exfoliant corporal cu parfum de trandafir."
+    },
+    "affiliateUrl": "https://link.amazon/B08RgkxS3",
+    "featured": true
+  },
+  {
+    "id": 9,
+    "name": "Kitsch Satin Heatless Curling Set",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Curls without heated styling tools.",
+    "descriptions": {
+      "en": "Curls without heated styling tools.",
+      "es": "Rizos sin herramientas de calor.",
+      "ro": "Bucle fără aparate cu căldură."
+    },
+    "affiliateUrl": "https://link.amazon/B0dYmO1SO",
+    "featured": true
+  },
+  {
+    "id": 10,
+    "name": "Real Techniques Everyday Essentials",
+    "category": "Beauty",
+    "tag": "BEAUTY FIND",
+    "description": "Makeup application tools.",
+    "descriptions": {
+      "en": "Makeup application tools.",
+      "es": "Accesorios para aplicar maquillaje.",
+      "ro": "Accesorii pentru aplicarea machiajului."
+    },
+    "affiliateUrl": "https://link.amazon/B07Kc3E6V",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "name": "Joseph Joseph DrawerStore",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Compact drawer organisation.",
+    "descriptions": {
+      "en": "Compact drawer organisation.",
+      "es": "Organización compacta de cajones.",
+      "ro": "Organizare compactă a sertarelor."
+    },
+    "affiliateUrl": "https://link.amazon/B012oMfpm",
+    "featured": true
+  },
+  {
+    "id": 12,
+    "name": "Xiaomi Motion-Activated Night Light 2",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Motion-activated lighting.",
+    "descriptions": {
+      "en": "Motion-activated lighting.",
+      "es": "Luz con sensor de movimiento.",
+      "ro": "Lumină cu senzor de mișcare."
+    },
+    "affiliateUrl": "https://link.amazon/B055eFpQu",
+    "featured": true
+  },
+  {
+    "id": 13,
+    "name": "Bodum Bistro Milk Frother",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Milk foam for coffee at home.",
+    "descriptions": {
+      "en": "Milk foam for coffee at home.",
+      "es": "Espuma de leche para café en casa.",
+      "ro": "Spumă de lapte pentru cafeaua de acasă."
+    },
+    "affiliateUrl": "https://link.amazon/B0ccggvMz",
+    "featured": true
+  },
+  {
+    "id": 14,
+    "name": "Yankee Candle Clean Cotton",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Freshly scented candle.",
+    "descriptions": {
+      "en": "Freshly scented candle.",
+      "es": "Vela de aroma fresco.",
+      "ro": "Lumânare cu parfum proaspăt."
+    },
+    "affiliateUrl": "https://link.amazon/B0h8T4cRk",
+    "featured": true
+  },
+  {
+    "id": 15,
+    "name": "GoMaihe Food Storage Containers",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Pantry organisation set.",
+    "descriptions": {
+      "en": "Pantry organisation set.",
+      "es": "Set para organizar la despensa.",
+      "ro": "Set pentru organizarea cămării."
+    },
+    "affiliateUrl": "https://link.amazon/B0701VOF9",
+    "featured": true
+  },
+  {
+    "id": 16,
+    "name": "Philips Fabric Shaver GC026/80",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Remove lint from fabrics.",
+    "descriptions": {
+      "en": "Remove lint from fabrics.",
+      "es": "Elimina bolitas de los tejidos.",
+      "ro": "Îndepărtează scamele de pe textile."
+    },
+    "affiliateUrl": "https://link.amazon/B0fbXPvj5",
+    "featured": true
+  },
+  {
+    "id": 17,
+    "name": "Umbra Trigg Wall Planters",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Decorative wall planters.",
+    "descriptions": {
+      "en": "Decorative wall planters.",
+      "es": "Maceteros decorativos de pared.",
+      "ro": "Ghivece decorative de perete."
+    },
+    "affiliateUrl": "https://link.amazon/B0eoDi7Gw",
+    "featured": true
+  },
+  {
+    "id": 18,
+    "name": "Philips 3000 Series Handheld Steamer",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Handheld garment steamer.",
+    "descriptions": {
+      "en": "Handheld garment steamer.",
+      "es": "Vaporizador de ropa portátil.",
+      "ro": "Aparat portabil de călcat cu abur."
+    },
+    "affiliateUrl": "https://link.amazon/B08sLDPzt",
+    "featured": true
+  },
+  {
+    "id": 19,
+    "name": "Levoit Dual 150 Humidifier",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Humidifier for indoor spaces.",
+    "descriptions": {
+      "en": "Humidifier for indoor spaces.",
+      "es": "Humidificador para interiores.",
+      "ro": "Umidificator pentru interior."
+    },
+    "affiliateUrl": "https://link.amazon/B0d1CVcUV",
+    "featured": true
+  },
+  {
+    "id": 20,
+    "name": "Stanley Quencher H2.0",
+    "category": "Home",
+    "tag": "HOME FIND",
+    "description": "Reusable drink tumbler.",
+    "descriptions": {
+      "en": "Reusable drink tumbler.",
+      "es": "Vaso reutilizable para bebidas.",
+      "ro": "Pahar reutilizabil pentru băuturi."
+    },
+    "affiliateUrl": "https://link.amazon/B017U3qtu",
+    "featured": true
+  },
+  {
+    "id": 21,
+    "name": "JW PEI Gabbi",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Statement handbag.",
+    "descriptions": {
+      "en": "Statement handbag.",
+      "es": "Bolso con personalidad.",
+      "ro": "Geantă cu personalitate."
+    },
+    "affiliateUrl": "https://link.amazon/B0iyhu3aW",
+    "featured": true
+  },
+  {
+    "id": 22,
+    "name": "Casio Vintage Mini LA670WEGA",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Retro digital watch.",
+    "descriptions": {
+      "en": "Retro digital watch.",
+      "es": "Reloj digital retro.",
+      "ro": "Ceas digital retro."
+    },
+    "affiliateUrl": "https://link.amazon/B0a6iUQOo",
+    "featured": true
+  },
+  {
+    "id": 23,
+    "name": "PAVOI Chunky Gold Hoops",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Gold-tone statement earrings.",
+    "descriptions": {
+      "en": "Gold-tone statement earrings.",
+      "es": "Pendientes llamativos de tono dorado.",
+      "ro": "Cercei statement în nuanță aurie."
+    },
+    "affiliateUrl": "https://link.amazon/B03MfVsEi",
+    "featured": true
+  },
+  {
+    "id": 24,
+    "name": "Ray-Ban Erika RB4171",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Everyday sunglasses.",
+    "descriptions": {
+      "en": "Everyday sunglasses.",
+      "es": "Gafas de sol para diario.",
+      "ro": "Ochelari de soare pentru fiecare zi."
+    },
+    "affiliateUrl": "https://link.amazon/B0d7VUccQ",
+    "featured": true
+  },
+  {
+    "id": 25,
+    "name": "BOSTANTEN Slim Wallet",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Compact everyday wallet.",
+    "descriptions": {
+      "en": "Compact everyday wallet.",
+      "es": "Cartera compacta para diario.",
+      "ro": "Portofel compact pentru zi cu zi."
+    },
+    "affiliateUrl": "https://link.amazon/B001xjCh6",
+    "featured": true
+  },
+  {
+    "id": 26,
+    "name": "LILYSILK Silk Scrunchie",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Silk hair accessory.",
+    "descriptions": {
+      "en": "Silk hair accessory.",
+      "es": "Coletero de seda.",
+      "ro": "Elastic de păr din mătase."
+    },
+    "affiliateUrl": "https://link.amazon/B0hXISAho",
+    "featured": true
+  },
+  {
+    "id": 27,
+    "name": "SONGMICS Travel Jewelry Box",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Jewellery storage for travel.",
+    "descriptions": {
+      "en": "Jewellery storage for travel.",
+      "es": "Joyero para viajes.",
+      "ro": "Cutie de bijuterii pentru călătorii."
+    },
+    "affiliateUrl": "https://link.amazon/B013LUPZe",
+    "featured": true
+  },
+  {
+    "id": 28,
+    "name": "Levi’s Hermosilla Belt",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Everyday outfit accessory.",
+    "descriptions": {
+      "en": "Everyday outfit accessory.",
+      "es": "Accesorio para conjuntos diarios.",
+      "ro": "Accesoriu pentru ținute zilnice."
+    },
+    "affiliateUrl": "https://link.amazon/B020NRyK6",
+    "featured": true
+  },
+  {
+    "id": 29,
+    "name": "Reisenthel Mini Maxi Shopper",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Foldable shopping bag.",
+    "descriptions": {
+      "en": "Foldable shopping bag.",
+      "es": "Bolsa de compra plegable.",
+      "ro": "Geantă de cumpărături pliabilă."
+    },
+    "affiliateUrl": "https://link.amazon/B0bCrKcLL",
+    "featured": true
+  },
+  {
+    "id": 30,
+    "name": "Fossil Logan RFID Card Case",
+    "category": "Style",
+    "tag": "STYLE FIND",
+    "description": "Compact card holder.",
+    "descriptions": {
+      "en": "Compact card holder.",
+      "es": "Tarjetero compacto.",
+      "ro": "Suport compact pentru carduri."
+    },
+    "affiliateUrl": "https://link.amazon/B06wTjLyl",
+    "featured": true
+  },
+  {
+    "id": 31,
+    "name": "Anker Nano Power Bank",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Portable charging accessory.",
+    "descriptions": {
+      "en": "Portable charging accessory.",
+      "es": "Accesorio de carga portátil.",
+      "ro": "Accesoriu portabil de încărcare."
+    },
+    "affiliateUrl": "https://link.amazon/B00f8iN0z",
+    "featured": true
+  },
+  {
+    "id": 32,
+    "name": "Logitech Pebble Mouse 2 M350s",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Compact wireless mouse.",
+    "descriptions": {
+      "en": "Compact wireless mouse.",
+      "es": "Ratón inalámbrico compacto.",
+      "ro": "Mouse wireless compact."
+    },
+    "affiliateUrl": "https://link.amazon/B03n0YeyE",
+    "featured": true
+  },
+  {
+    "id": 33,
+    "name": "UGREEN Foldable Phone Stand",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Foldable desk phone stand.",
+    "descriptions": {
+      "en": "Foldable desk phone stand.",
+      "es": "Soporte plegable para móvil.",
+      "ro": "Suport pliabil pentru telefon."
+    },
+    "affiliateUrl": "https://link.amazon/B00fFRNzZ",
+    "featured": true
+  },
+  {
+    "id": 34,
+    "name": "Soundcore Select 4 Go",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Portable speaker.",
+    "descriptions": {
+      "en": "Portable speaker.",
+      "es": "Altavoz portátil.",
+      "ro": "Boxă portabilă."
+    },
+    "affiliateUrl": "https://link.amazon/B0clGB0mA",
+    "featured": true
+  },
+  {
+    "id": 35,
+    "name": "Soundcore P20i",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Wireless earbuds.",
+    "descriptions": {
+      "en": "Wireless earbuds.",
+      "es": "Auriculares inalámbricos.",
+      "ro": "Căști wireless."
+    },
+    "affiliateUrl": "https://link.amazon/B0j7Or2fK",
+    "featured": true
+  },
+  {
+    "id": 36,
+    "name": "Fujifilm Instax Mini Link 3",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Print photos from your phone.",
+    "descriptions": {
+      "en": "Print photos from your phone.",
+      "es": "Imprime fotos desde tu móvil.",
+      "ro": "Imprimă fotografii de pe telefon."
+    },
+    "affiliateUrl": "https://link.amazon/B01eYkFvZ",
+    "featured": true
+  },
+  {
+    "id": 37,
+    "name": "Logitech Pebble Keys 2 K380s",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Compact wireless keyboard.",
+    "descriptions": {
+      "en": "Compact wireless keyboard.",
+      "es": "Teclado inalámbrico compacto.",
+      "ro": "Tastatură wireless compactă."
+    },
+    "affiliateUrl": "https://link.amazon/B01FVj4Wj",
+    "featured": true
+  },
+  {
+    "id": 38,
+    "name": "Samsung Galaxy SmartTag2",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Item tracking accessory for compatible devices.",
+    "descriptions": {
+      "en": "Item tracking accessory for compatible devices.",
+      "es": "Localizador para dispositivos compatibles.",
+      "ro": "Accesoriu de localizare pentru dispozitive compatibile."
+    },
+    "affiliateUrl": "https://link.amazon/B0bHs5lT4",
+    "featured": true
+  },
+  {
+    "id": 39,
+    "name": "Xiaomi Mi LCD Writing Tablet",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Reusable writing tablet.",
+    "descriptions": {
+      "en": "Reusable writing tablet.",
+      "es": "Tableta de escritura reutilizable.",
+      "ro": "Tabletă reutilizabilă pentru notițe."
+    },
+    "affiliateUrl": "https://link.amazon/B0823526O",
+    "featured": true
+  },
+  {
+    "id": 40,
+    "name": "UGREEN USB Hub",
+    "category": "Tech",
+    "tag": "TECH FIND",
+    "description": "Connect USB accessories.",
+    "descriptions": {
+      "en": "Connect USB accessories.",
+      "es": "Conecta accesorios USB.",
+      "ro": "Conectează accesorii USB."
+    },
+    "affiliateUrl": "https://link.amazon/B06wecmZ1",
+    "featured": true
+  },
+  {
+    "id": 41,
+    "name": "LEGO Botanicals Mini Orchid",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Buildable decorative orchid.",
+    "descriptions": {
+      "en": "Buildable decorative orchid.",
+      "es": "Orquídea decorativa para montar.",
+      "ro": "Orhidee decorativă de construit."
+    },
+    "affiliateUrl": "https://link.amazon/B0hSGkiKa",
+    "featured": true
+  },
+  {
+    "id": 42,
+    "name": "Rituals Homme Small Gift Set",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Men’s grooming gift set.",
+    "descriptions": {
+      "en": "Men’s grooming gift set.",
+      "es": "Set de cuidado masculino.",
+      "ro": "Set cadou de îngrijire pentru bărbați."
+    },
+    "affiliateUrl": "https://link.amazon/B0d0FDROO",
+    "featured": true
+  },
+  {
+    "id": 43,
+    "name": "Fujifilm Instax Mini 12",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Instant camera; film required.",
+    "descriptions": {
+      "en": "Instant camera; film required.",
+      "es": "Cámara instantánea; necesita película.",
+      "ro": "Aparat foto instant; necesită film."
+    },
+    "affiliateUrl": "https://link.amazon/B0iAyC5Lp",
+    "featured": true
+  },
+  {
+    "id": 44,
+    "name": "Fujifilm Instax Mini Film – 40 Sheets",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "40 photos for Instax Mini cameras and printers.",
+    "descriptions": {
+      "en": "40 photos for Instax Mini cameras and printers.",
+      "es": "40 fotos para cámaras e impresoras Instax Mini.",
+      "ro": "40 de fotografii pentru aparate și imprimante Instax Mini."
+    },
+    "affiliateUrl": "https://link.amazon/B0927n9qp",
+    "featured": true
+  },
+  {
+    "id": 45,
+    "name": "LEGO Speed Champions Ferrari SF-24",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Buildable Formula 1 car.",
+    "descriptions": {
+      "en": "Buildable Formula 1 car.",
+      "es": "Coche de Fórmula 1 para montar.",
+      "ro": "Mașină de Formula 1 de construit."
+    },
+    "affiliateUrl": "https://link.amazon/B08TrGcA2",
+    "featured": true
+  },
+  {
+    "id": 46,
+    "name": "Cocktail Bar Set",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Accessories for making cocktails at home.",
+    "descriptions": {
+      "en": "Accessories for making cocktails at home.",
+      "es": "Accesorios para preparar cócteles en casa.",
+      "ro": "Accesorii pentru cocktailuri acasă."
+    },
+    "affiliateUrl": "https://link.amazon/B0bdmATs1",
+    "featured": true
+  },
+  {
+    "id": 47,
+    "name": "LEUCHTTURM1917 A5 Notebook",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Notebook for ideas and planning.",
+    "descriptions": {
+      "en": "Notebook for ideas and planning.",
+      "es": "Cuaderno para ideas y planificación.",
+      "ro": "Caiet pentru idei și planificare."
+    },
+    "affiliateUrl": "https://link.amazon/B09C7CTBh",
+    "featured": true
+  },
+  {
+    "id": 48,
+    "name": "Candle Warmer Lamp",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Lamp for warming scented candles.",
+    "descriptions": {
+      "en": "Lamp for warming scented candles.",
+      "es": "Lámpara para calentar velas aromáticas.",
+      "ro": "Lampă pentru încălzirea lumânărilor parfumate."
+    },
+    "affiliateUrl": "https://link.amazon/B0faESDnW",
+    "featured": true
+  },
+  {
+    "id": 49,
+    "name": "Parker Jotter Gift Set",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Elegant writing gift set.",
+    "descriptions": {
+      "en": "Elegant writing gift set.",
+      "es": "Set de escritura elegante.",
+      "ro": "Set elegant de scris."
+    },
+    "affiliateUrl": "https://link.amazon/B0797vM4a",
+    "featured": true
+  },
+  {
+    "id": 50,
+    "name": "Moleskine Passion Recipe Journal",
+    "category": "Gifts",
+    "tag": "GIFT IDEA",
+    "description": "Journal for favourite recipes.",
+    "descriptions": {
+      "en": "Journal for favourite recipes.",
+      "es": "Cuaderno para recetas favoritas.",
+      "ro": "Jurnal pentru rețetele preferate."
+    },
+    "affiliateUrl": "https://link.amazon/B0bPWQx5G",
+    "featured": true
+  }
 ];
-// Replace demo records above with real products, accurate prices, image URLs and approved affiliate URLs.
-// Never publish illustrative prices or placeholder retailer links as real recommendations.
-const favorites = new Set(JSON.parse(localStorage.getItem("gfc-favorites") || "[]"));
+const favorites = new Set(JSON.parse(localStorage.getItem("gfc-favorites-v2") || "[]"));
 const grid = document.getElementById("productGrid");
 const search = document.getElementById("searchInput");
 const category = document.getElementById("categoryFilter");
@@ -21,15 +713,20 @@ const dictionary={"GOOD FINDS, BETTER EVERYDAY LIVING": ["BUENOS HALLAZGOS, MEJO
 const tr=(en,es,ro)=>lang==="es"?es:lang==="ro"?ro:en;
 const tx=k=>lang==="en"?k:(dictionary[k]?.[lang==="es"?0:1]||k);
 const money = n => new Intl.NumberFormat(({en:"en-GB",es:"es-ES",ro:"ro-RO"}[lang]),{style:"currency",currency:"EUR"}).format(n);
-const demoNames=[["Set de brillo diario", "Set pentru strălucire zilnică"], ["Organizador para el hogar", "Organizator pentru casă"], ["Bolso minimalista", "Geantă minimalistă"], ["Mejora para el escritorio", "Accesoriu pentru birou"], ["Pequeños regalos", "Mici cadouri"], ["Esencial de cocina", "Accesoriu de bucătărie"]];
-const pname=p=>p.names?.[lang] || (lang==="en"?p.name:demoNames[p.id-1]?.[lang==="es"?0:1]||p.name);
-const pdesc=p=>p.descriptions?.[lang] || tr(p.description,"Producto de demostración. No es una oferta real.","Produs demonstrativ. Nu este o ofertă reală.");
+const pname=p=>p.name;
+const pdesc=p=>p.descriptions[lang] || p.description;
+const checkPrice=()=>tr("Check price on Amazon","Consultar precio en Amazon","Vezi prețul pe Amazon");
+const placeholder=p=>`<div style="height:100%;min-height:160px;display:grid;place-items:center;background:#eee9e1;color:#514b43;padding:24px;text-align:center;">${pname(p)}</div>`;
+price.disabled=true;
+sort.disabled=true;
+price.value="all";
+sort.value="featured";
 function render(){
  let list = products.filter(p=>{
   const q=search.value.trim().toLowerCase();
   const matchesText=(pname(p)+" "+tx(p.category)+" "+pdesc(p)).toLowerCase().includes(q);
   const matchesCat=category.value==="All"||p.category===category.value;
-  const matchesPrice=price.value==="all"||(price.value==="under20"&&p.price<20)||(price.value==="20to50"&&p.price>=20&&p.price<=50)||(price.value==="over50"&&p.price>50);
+  const matchesPrice=true;
   return matchesText&&matchesCat&&matchesPrice&&(!savedOnly||favorites.has(p.id));
  });
  if(sort.value==="low") list.sort((a,b)=>a.price-b.price);
@@ -37,14 +734,14 @@ function render(){
  grid.innerHTML=list.map(p=>`
   <article class="product-card">
    <div class="product-visual" data-open="${p.id}" tabindex="0" role="button" aria-label="View ${pname(p)}">
-    <img src="${p.image}" alt="${pname(p)}" loading="lazy" onerror="this.style.opacity='.15'">
-    <span class="product-tag">${tr(p.tag,"DEMO","DEMO")}</span>
+     ${placeholder(p)}
+    <span class="product-tag">${tr(p.tag, "SELECCIÓN", "RECOMANDARE")}</span>
     <button class="save-button ${favorites.has(p.id)?"saved":""}" data-save="${p.id}" aria-label="${favorites.has(p.id)?"Remove from":"Save to"} favourites">${favorites.has(p.id)?"♥":"♡"}</button>
    </div>
    <div class="product-info">
-    <div class="product-meta"><span>${tx(p.category)}</span><span>GOOD FIND Nº 0${p.id}</span></div>
+    <div class="product-meta"><span>${tx(p.category)}</span><span>GOOD FIND Nº ${String(p.id).padStart(2,"0")}</span></div>
     <h3>${pname(p)}</h3><p>${pdesc(p)}</p>
-    <div class="product-bottom"><span class="product-price">${money(p.price)}</span><button class="view-link" data-open="${p.id}">${tr("DISCOVER","DESCUBRIR","DESCOPERĂ")} ↗</button></div>
+    <div class="product-bottom"><span class="product-price">${checkPrice()}</span><button class="view-link" data-open="${p.id}">${tr("DISCOVER","DESCUBRIR","DESCOPERĂ")} ↗</button></div>
    </div>
   </article>`).join("");
  document.getElementById("resultCount").textContent=`${list.length} ${savedOnly?tr("SAVED","GUARDADOS","SALVATE"):tr("FINDS","HALLAZGOS","DESCOPERIRI")}`;
@@ -53,19 +750,20 @@ function render(){
 }
 function showProduct(id){
  const p=products.find(x=>x.id===Number(id)); if(!p)return;
- document.getElementById("dialogImage").style.backgroundImage=`url("${p.image}")`;
- document.getElementById("dialogCategory").textContent=tx(p.category)+" / GOOD FIND Nº 0"+p.id;
+ document.getElementById("dialogImage").style.backgroundImage="none";
+ document.getElementById("dialogCategory").textContent=tx(p.category)+" / GOOD FIND Nº "+String(p.id).padStart(2,"0");
  document.getElementById("dialogTitle").textContent=pname(p);
  document.getElementById("dialogDescription").textContent=pdesc(p);
- document.getElementById("dialogPrice").textContent=money(p.price);
+ document.getElementById("dialogPrice").textContent=checkPrice();
  // Placeholder destination: replace with your own approved affiliate URL.
  document.getElementById("dialogLink").href=p.affiliateUrl || "#";
  document.getElementById("dialogLink").onclick=e=>{if(!p.affiliateUrl){e.preventDefault();alert(tr("Demo product.","Producto de demostración.","Produs demonstrativ."));}};
+ const link=document.getElementById("dialogLink"); link.target="_blank"; link.rel="sponsored noopener noreferrer"; link.textContent=checkPrice();
  dialog.showModal();
 }
 grid.addEventListener("click",e=>{
  const save=e.target.closest("[data-save]");
- if(save){const id=Number(save.dataset.save);favorites.has(id)?favorites.delete(id):favorites.add(id);localStorage.setItem("gfc-favorites",JSON.stringify([...favorites]));render();return;}
+ if(save){const id=Number(save.dataset.save);favorites.has(id)?favorites.delete(id):favorites.add(id);localStorage.setItem("gfc-favorites-v2",JSON.stringify([...favorites]));render();return;}
  const open=e.target.closest("[data-open]");if(open)showProduct(open.dataset.open);
 });
 grid.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-open]")){e.preventDefault();showProduct(e.target.dataset.open);}});
@@ -83,5 +781,5 @@ render();
 
 const languageSelect=document.getElementById("languageSelect");
 const originalText=new Map([...document.querySelectorAll("[data-i18n]")].map(el=>[el,el.textContent]));
-function applyLanguage(){document.documentElement.lang=lang;languageSelect.value=lang;originalText.forEach((original,el)=>{el.textContent=lang==="en"?original:tx(el.dataset.i18n);});search.placeholder=tr("Search the good stuff…","Busca productos…","Caută produse…");if(dialog.open)dialog.close();render();}
+function applyLanguage(){document.documentElement.lang=lang;languageSelect.value=lang;originalText.forEach((original,el)=>{el.textContent=lang==="en"?original:tx(el.dataset.i18n); if(el.dataset.i18n?.startsWith("A preview of our product collection")) el.textContent=tr("Prices and availability may change. Check Amazon before buying.","Los precios y la disponibilidad pueden cambiar. Consulta Amazon antes de comprar.","Prețurile și disponibilitatea se pot schimba. Verifică Amazon înainte de cumpărare.");});search.placeholder=tr("Search the good stuff…","Busca productos…","Caută produse…");if(dialog.open)dialog.close();render();}
 languageSelect.addEventListener("change",()=>{lang=languageSelect.value;localStorage.setItem("gfc-language",lang);applyLanguage();});applyLanguage();
